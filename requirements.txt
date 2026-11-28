@@ -1,0 +1,12 @@
+# Tested on Kaggle notebooks (Python 3.13, Ultralytics 8.4.220). Versions below are lower bounds, not pins.
+# PyTorch is installed automatically as a dependency of ultralytics.
+
+ultralytics>=8.3.0       # YOLO11 detection / classification and ByteTrack tracking (AGPL-3.0)
+opencv-python>=4.8       # video reading / writing and drawing
+numpy>=1.24
+pandas>=2.0              # crossing_events.csv and result tables
+matplotlib>=3.7          # preview grids in the notebooks
+PyYAML>=6.0              # dataset yaml files
+
+roboflow>=1.1            # only 01-data.ipynb (dataset download)
+imageio-ffmpeg>=0.4.9    # only 03-demo.ipynb (re-encodes the output video to H.264)

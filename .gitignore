@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Datasets and Kaggle working folders (recreate them with notebooks/01-data.ipynb)
+raw/
+data/
+capds/
+cap_top/
+rf_export/
+label_frames/
+mini/
+mini2/
+runs/
+*.cache
+
+# Archives
+*.zip
+
+# Model weights: ignore all, except the ones kept on purpose in models/
+*.pt
+!models/*.pt
+
+# Videos: ignored by default. Delete this line only if you have the right to share the demo video
+*.mp4
+
+# Secrets (never commit API keys)
+kaggle.json
+*.key
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
