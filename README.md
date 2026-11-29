@@ -6,11 +6,11 @@ Built end to end in Kaggle notebooks (free GPU, no local GPU).
 
 ![Demo](results/demo.gif)
 
-*23 s clip of one capping machine, processed offline. Video credit: **add the owner / source link here**.*
+*23 s clip of one capping machine, processed offline. Video credit: https://youtu.be/9ejPpJFH6W8?si=W3cKLhJO2I9uuaHG
 
 ---
 
-## Honest summary
+## Summary
 
 This repository is a **learning project and a demo, not a production inspection system**.
 
